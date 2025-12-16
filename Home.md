@@ -1,0 +1,1 @@
+Welcome to the Databricks_Asset_Bundle_Medallion_Aarchitecture wiki!
