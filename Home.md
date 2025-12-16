@@ -1,6 +1,6 @@
-Welcome to the CI/CD with Databricks (Udemy Course) wiki!
+Welcome to the CI/CD with Databricks wiki!
 
-Each page contains the code snippets used in the project files in the `dab_project`.
+Each page contains the code snippets used in the project files in the `Databricks_Asset_Bundle_Medallion_Aarchitecture`.
 
 ***
 
